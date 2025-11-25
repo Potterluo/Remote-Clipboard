@@ -1,0 +1,28 @@
+{
+  "name": "remote-clipboard",
+  "version": "1.0.0",
+  "description": "私有远程剪贴板服务 - 支持端到端加密",
+  "scripts": {
+    "install:all": "npm run install:server && npm run install:client",
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "deploy": "bash deploy.sh",
+    "stop": "bash stop.sh",
+    "backup": "bash backup.sh"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "remote-clipboard",
+    "encrypted",
+    "cross-device",
+    "web-app"
+  ],
+  "author": "",
+  "license": "MIT"
+}
